@@ -1,62 +1,92 @@
 .product-page {
-  padding: 32px;
-  max-width: 1000px;
-  margin: 0 auto;
+	padding: 32px;
+	max-width: 1000px;
+	margin: 0 auto;
 }
 
 .product-page h2 {
-  text-align: center;
-  margin-bottom: 32px;
-  color: #946B53;
-  font-size: 28px;
+	text-align: center;
+	margin-bottom: 32px;
+	color: #946b53;
+	font-size: 28px;
 }
 
 .product-detail {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 32px;
-  align-items: flex-start;
-  background-color: white;
-  padding: 32px;
-  border-radius: 24px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 32px;
+	align-items: flex-start;
+	background-color: white;
+	padding: 32px;
+	border-radius: 24px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .product-detail img {
-  width: 100%;
-  max-width: 350px;
-  border-radius: 20px;
+	width: 100%;
+	max-width: 350px;
+	border-radius: 20px;
 }
 
 .product-info {
-  flex: 1;
+	flex: 1;
 }
 
 .product-info p {
-  margin-bottom: 16px;
-  font-size: 18px;
+	margin-bottom: 16px;
+	font-size: 18px;
 }
 
 .product-info button {
-  background-color: #946B53;
-  color: white;
-  border: none;
-  padding: 11px 24px;
-  border-radius: 40px;
-  cursor: pointer;
-  font-size: 16px;
-  margin-bottom: 16px;
+	background-color: #946b53;
+	color: white;
+	border: none;
+	padding: 11px 24px;
+	border-radius: 40px;
+	cursor: pointer;
+	font-size: 16px;
+	margin-bottom: 16px;
 }
 
 .product-info a {
-  color: #946B53;
-  text-decoration: none;
-  font-size: 16px;
+	color: #946b53;
+	text-decoration: none;
+	font-size: 16px;
 }
 
-.loading, .error-message {
-  text-align: center;
-  padding: 32px;
-  font-size: 18px;
-  color: #946B53;
+.loading,
+.error-message {
+	text-align: center;
+	padding: 32px;
+	font-size: 18px;
+	color: #946b53;
+}
+
+@media (max-width: 1024px) {
+	.product-detail {
+		gap: 24px;
+	}
+}
+
+@media (max-width: 768px) {
+	.product-page {
+		padding: 16px;
+	}
+	.product-detail {
+		flex-direction: column;
+		align-items: center;
+		padding: 20px;
+	}
+	.product-detail img {
+		max-width: 280px;
+	}
+	.product-info {
+		text-align: center;
+	}
+	.product-info p {
+		font-size: 16px;
+	}
+	.product-page h2 {
+		font-size: 24px;
+	}
 }

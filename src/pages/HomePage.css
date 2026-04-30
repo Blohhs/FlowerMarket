@@ -1,32 +1,74 @@
 .banner {
-	background-color: #EBDED5;
+	background-color: #ebded5;
 	text-align: center;
 	padding: 32px;
 	margin: 16px;
 	border-radius: 24px;
-  }
-  
-  .banner h1 {
-	color: #946B53;
+}
+
+.banner h1 {
+	color: #946b53;
 	margin-bottom: 8px;
 	font-size: 32px;
-  }
-  
-  .banner p {
+}
+
+.banner p {
 	font-size: 18px;
-  }
-  
-  .products {
+}
+
+.products {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 24px;
 	justify-content: center;
 	padding: 16px;
-  }
-  
-  .loading, .error-message {
+}
+
+.product-card {
+	width: 280px;
+}
+
+.product-card img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border-radius: 16px;
+}
+
+.loading,
+.error-message {
 	text-align: center;
 	padding: 32px;
 	font-size: 18px;
-	color: #946B53;
-  }
+	color: #946b53;
+}
+
+@media (max-width: 1024px) {
+	.products {
+		gap: 20px;
+	}
+	.product-card {
+		width: 260px;
+	}
+}
+
+@media (max-width: 768px) {
+	.banner {
+		margin: 8px;
+		padding: 20px;
+	}
+	.banner h1 {
+		font-size: 24px;
+	}
+	.banner p {
+		font-size: 16px;
+	}
+	.products {
+		gap: 16px;
+		padding: 8px;
+	}
+	.product-card {
+		width: 220px;
+	}
+}

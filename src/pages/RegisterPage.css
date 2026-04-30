@@ -1,92 +1,112 @@
 .register-container {
-  max-width: 480px;
-  margin: 32px auto;
-  background: white;
-  padding: 32px;
-  border-radius: 24px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+	max-width: 480px;
+	margin: 32px auto;
+	background: white;
+	padding: 32px;
+	border-radius: 24px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 .register-container h1 {
-  text-align: center;
-  color: #946B53;
-  font-size: 29px;
-  margin-bottom: 16px;
+	text-align: center;
+	color: #946b53;
+	font-size: 29px;
+	margin-bottom: 16px;
 }
 
 .subtitle {
-  text-align: center;
-  margin-bottom: 32px;
-  color: #7f8c8d;
-  font-size: 16px;
+	text-align: center;
+	margin-bottom: 32px;
+	color: #7f8c8d;
+	font-size: 16px;
 }
 
 .input-group {
-  margin-bottom: 19px;
+	margin-bottom: 19px;
 }
 
 .input-group label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 5px;
-  text-transform: uppercase;
-  font-size: 13px;
-  color: #2c3e50;
+	display: block;
+	font-weight: 600;
+	margin-bottom: 5px;
+	text-transform: uppercase;
+	font-size: 13px;
+	color: #2c3e50;
 }
 
 .input-group input {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ddd;
-  border-radius: 12px;
-  font-size: 16px;
+	width: 100%;
+	padding: 13px;
+	border: 1px solid #ddd;
+	border-radius: 12px;
+	font-size: 16px;
 }
 
 .create-btn {
-  width: 100%;
-  background: #946B53;
-  color: white;
-  padding: 13px;
-  border: none;
-  border-radius: 40px;
-  font-weight: bold;
-  cursor: pointer;
-  margin-top: 8px;
-  font-size: 16px;
+	width: 100%;
+	background: #946b53;
+	color: white;
+	padding: 13px;
+	border: none;
+	border-radius: 40px;
+	font-weight: bold;
+	cursor: pointer;
+	margin-top: 8px;
+	font-size: 16px;
 }
 
 .social-section {
-  text-align: center;
-  margin: 32px 0;
+	text-align: center;
+	margin: 32px 0;
 }
 
 .social-section p {
-  margin-bottom: 16px;
-  font-size: 14px;
+	margin-bottom: 16px;
+	font-size: 14px;
 }
 
 .social-buttons {
-  display: flex;
-  gap: 16px;
-  justify-content: center;
+	display: flex;
+	gap: 16px;
+	justify-content: center;
 }
 
 .social {
-  padding: 8px 24px;
-  border: none;
-  border-radius: 40px;
-  background: #f0f0f0;
-  cursor: pointer;
-  font-size: 14px;
+	padding: 8px 24px;
+	border: none;
+	border-radius: 40px;
+	background: #f0f0f0;
+	cursor: pointer;
+	font-size: 14px;
 }
 
 .signin-link {
-  text-align: center;
-  margin-top: 24px;
-  font-size: 14px;
+	text-align: center;
+	margin-top: 24px;
+	font-size: 14px;
 }
 
 .signin-link a {
-  color: #946B53;
-  text-decoration: none;
+	color: #946b53;
+	text-decoration: none;
+}
+
+@media (max-width: 768px) {
+	.register-container {
+		margin: 16px;
+		padding: 20px;
+	}
+	.register-container h1 {
+		font-size: 24px;
+	}
+	.subtitle {
+		font-size: 14px;
+	}
+	.social-buttons {
+		flex-direction: column;
+		align-items: center;
+	}
+	.social {
+		width: 150px;
+	}
 }
