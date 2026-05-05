@@ -1,16 +1,22 @@
-# React + Vite
+# FlowerMarket — интернет-магазин цветов
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный проект интернет-магазина цветов. Реализована клиентская часть на React с маршрутизацией, корзиной и адаптивной вёрсткой.
 
-Currently, two official plugins are available:
+## Функциональность
+- Главная страница с приветственным баннером и карточками товаров
+- Каталог товаров с поиском по названию и сортировкой по цене
+- Страница детального просмотра товара
+- Корзина: добавление, удаление, изменение количества, оформление заказа через alert
+- Корзина сохраняется в localStorage (не теряется после перезагрузки)
+- Страница регистрации (только вёрстка, без отправки данных)
+- Адаптивность: desktop, планшет, мобильные устройства
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Используемые технологии
+- React (функциональные компоненты, хуки)
+- React Router (навигация)
+- Context API (управление состоянием корзины)
+- CSS (Flexbox, Grid, медиазапросы)
+- LocalStorage
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Демо проекта
+https://flower-market-kohl.vercel.app/
